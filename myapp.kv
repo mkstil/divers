@@ -1,0 +1,720 @@
+Windowmaneger:
+    MainWindow:
+    ChegaWindow:
+    Gazwindow:
+    Moufwindow:
+    Shoswindow:
+    Backwindow:
+    Childwindow:
+    Womthwindow:
+    Diverswindow:
+    Dresswindow:
+    PayWindow:
+     
+<MainWindow>:
+    name: 'Gpage' 
+
+    Image:
+        id:ph1
+        pos_hint:{'center_x':0.5 , 'center_y':0.5}
+        size_hint_y:None
+        height:1800
+        size_hint_x:None
+        width:1600
+         
+        source: 'backg.jpg'
+    ActionBar:
+        size:root.width,50
+        pos_hint:{'top':1}
+        ActionView:
+            use_separator:True
+            
+            ActionPrevious:
+                 
+                with_previous: False
+                 
+                app_icon:'menuicon.jpg'
+                #on_release:
+                #    app.root.current="Gpage"
+            ActionButton:
+                text:'pay'
+                background_color:1,0,1,1
+                icon:'byicon.png'
+                on_release:
+                    app.root.current="paye"
+
+     
+    Button:
+                    
+        id:bchega
+         
+        font_size:45
+        pos_hint:{'center_x':0.2 , 'center_y':0.6}
+        size_hint_y:None
+        height:58
+        size_hint_x:None
+        width:100
+        background_color:(0,145/255.0,0,1)    
+        on_release:
+            app.root.current="chega"
+           
+            
+        Image:
+            source: 'btnchg.png'
+            center_x:self.parent.center_x
+            center_y:self.parent.center_y
+         
+    Button:
+                    
+        id:bgaze
+         
+        font_size:45
+        pos_hint:{'center_x':0.2 , 'center_y':0.4}
+        size_hint_y:None
+        height:58
+        size_hint_x:None
+        width:100
+        background_color:(0,145/255.0,0,1)    
+        on_release:
+            app.root.current="gaze"
+           
+            
+        Image:
+            source: 'btngz.png'
+            center_x:self.parent.center_x
+            center_y:self.parent.center_y   
+
+
+    Button:
+                    
+        id:bmouftil
+         
+        font_size:45
+        pos_hint:{'center_x':0.2 , 'center_y':0.2}
+        size_hint_y:None
+        height:58
+        size_hint_x:None
+        width:100
+        background_color:(0,145/255.0,0,1)    
+        on_release:
+            app.root.current="mouf"
+           
+            
+        Image:
+            source: 'btnmof.png'
+            center_x:self.parent.center_x
+            center_y:self.parent.center_y
+
+
+    
+    Button:
+                    
+        id:bshos
+         
+        font_size:45
+        pos_hint:{'center_x':0.5 , 'center_y':0.6}
+        size_hint_y:None
+        height:58
+        size_hint_x:None
+        width:100
+        background_color:(0,145/255.0,0,1)    
+        on_release:
+            app.root.current="shos"
+           
+            
+        Image:
+            source: 'btnvshos.png'
+            center_x:self.parent.center_x
+            center_y:self.parent.center_y   
+
+
+
+    Button:
+                    
+        id:bcdress
+         
+        font_size:45
+        pos_hint:{'center_x':0.5 , 'center_y':0.4}
+        size_hint_y:None
+        height:58
+        size_hint_x:None
+        width:100
+        background_color:(0,145/255.0,0,1)    
+        on_release:
+            app.root.current="dress"
+           
+            
+        Image:
+            source: 'btndress.png'
+            center_x:self.parent.center_x
+            center_y:self.parent.center_y
+
+
+
+    Button:
+                    
+        id:bchild
+         
+        font_size:45
+        pos_hint:{'center_x':0.5 , 'center_y':0.2}
+        size_hint_y:None
+        height:58
+        size_hint_x:None
+        width:100
+        background_color:(0,145/255.0,0,1)    
+        on_release:
+            app.root.current="child"
+           
+            
+        Image:
+            source: 'btnchild.png'
+            center_x:self.parent.center_x
+            center_y:self.parent.center_y   
+
+
+
+    Button:
+                    
+        id:bwomth
+         
+        font_size:45
+        pos_hint:{'center_x':0.8 , 'center_y':0.6}
+        size_hint_y:None
+        height:58
+        size_hint_x:None
+        width:100
+        background_color:(0,145/255.0,0,1)    
+        on_release:
+            app.root.current="womth"
+           
+            
+        Image:
+            source: 'btnwomth.png'
+            center_x:self.parent.center_x
+            center_y:self.parent.center_y
+
+
+    Button:
+                    
+        id:bgback
+         
+        font_size:45
+        pos_hint:{'center_x':0.8, 'center_y':0.4}
+        size_hint_y:None
+        height:58
+        size_hint_x:None
+        width:100
+        background_color:(0,145/255.0,0,1)    
+        on_release:
+            app.root.current="back"
+           
+            
+        Image:
+            source: 'btnback.png'
+            center_x:self.parent.center_x
+            center_y:self.parent.center_y   
+
+
+
+    Button:
+                    
+        id:bdivers
+         
+        font_size:45
+        pos_hint:{'center_x':0.8, 'center_y':0.2}
+        size_hint_y:None
+        height:58
+        size_hint_x:None
+        width:100
+        background_color:(0,145/255.0,0,1)    
+        on_release:
+            app.root.current="divers"
+           
+            
+        Image:
+            source: 'btndiver.png'
+            center_x:self.parent.center_x
+            center_y:self.parent.center_y
+
+     
+
+
+
+ 
+
+
+
+<ChegaWindow>:
+    name: 'chega'
+    Image:
+        id:ph1
+        pos_hint:{'center_x':0.5 , 'center_y':0.5}
+        size_hint_y:None
+        height:1800
+        size_hint_x:None
+        width:2000
+        source:  'bakg1.jpeg'
+    ScrollView:
+        do_scroll_x: False
+        do_scroll_y: True
+
+        BoxLayout:
+            id: main_box
+            orientation: 'vertical'
+            size_hint_y: None
+            height: self.minimum_height
+            spacing: 20
+             
+    ActionBar:
+        size:root.width,50
+        pos_hint:{'top':1}
+        background_color:0,0,0,0
+        #background_image:'img/cap.png'
+        
+        ActionView:
+            use_separator:True
+            
+            ActionPrevious:
+                 
+                with_previous: False
+                 
+                app_icon:'menuicon.jpg'
+                on_release:
+                    app.root.current="Gpage"
+            ActionButton:
+                text:'pay'
+                background_color:1,0,1,1
+                icon:'byicon.png'
+                on_release:
+                    app.root.current="paye"            
+                
+                
+                    
+                
+
+
+
+<Gazwindow>:
+    name:'gaze'
+     
+    Image:
+        id:ph1
+        pos_hint:{'center_x':0.5 , 'center_y':0.5}
+        size_hint_y:None
+        height:1800
+        size_hint_x:None
+        width:2000
+        source:  'bakg1.jpeg'
+    ScrollView:
+        do_scroll_x: False
+        do_scroll_y: True
+
+        BoxLayout:
+            id: main_box
+            orientation: 'vertical'
+            size_hint_y: None
+            height: self.minimum_height
+            spacing: 20
+             
+    ActionBar:
+        size:root.width,50
+        pos_hint:{'top':1}
+        background_color:0,0,0,0
+        #background_image:'img/cap.png'
+        
+        ActionView:
+            use_separator:True
+            
+            ActionPrevious:
+                 
+                with_previous: False
+                 
+                app_icon:'menuicon.jpg'
+                on_release:
+                    app.root.current="Gpage"
+            ActionButton:
+                text:'pay'
+                background_color:1,0,1,1
+                icon:'byicon.png'
+                on_release:
+                    app.root.current="paye"          
+
+
+
+
+
+<Moufwindow>:
+    name:'mouf'
+     
+    Image:
+        id:ph1
+        pos_hint:{'center_x':0.5 , 'center_y':0.5}
+        size_hint_y:None
+        height:1800
+        size_hint_x:None
+        width:2000
+        source:  'bakg1.jpeg'
+    ScrollView:
+        do_scroll_x: False
+        do_scroll_y: True
+
+        BoxLayout:
+            id: main_box
+            orientation: 'vertical'
+            size_hint_y: None
+            height: self.minimum_height
+            spacing: 20
+             
+    ActionBar:
+        size:root.width,50
+        pos_hint:{'top':1}
+        background_color:0,0,0,0
+        #background_image:'img/cap.png'
+        
+        ActionView:
+            use_separator:True
+            
+            ActionPrevious:
+                 
+                with_previous: False
+                 
+                app_icon:'menuicon.jpg'
+                on_release:
+                    app.root.current="Gpage"
+            ActionButton:
+                text:'pay'
+                background_color:1,0,1,1
+                icon:'byicon.png'
+                on_release:
+                    app.root.current="paye"  
+
+
+
+
+
+<Shoswindow>:
+    name:'shos'
+     
+    Image:
+        id:ph1
+        pos_hint:{'center_x':0.5 , 'center_y':0.5}
+        size_hint_y:None
+        height:1800
+        size_hint_x:None
+        width:2000
+        source:  'bakg1.jpeg'
+    ScrollView:
+        do_scroll_x: False
+        do_scroll_y: True
+
+        BoxLayout:
+            id: main_box
+            orientation: 'vertical'
+            size_hint_y: None
+            height: self.minimum_height
+            spacing: 20
+             
+    ActionBar:
+        size:root.width,50
+        pos_hint:{'top':1}
+        background_color:0,0,0,0
+        #background_image:'img/cap.png'
+        
+        ActionView:
+            use_separator:True
+            
+            ActionPrevious:
+                 
+                with_previous: False
+                 
+                app_icon:'menuicon.jpg'
+                on_release:
+                    app.root.current="Gpage"
+            ActionButton:
+                text:'pay'
+                background_color:1,0,1,1
+                icon:'byicon.png'
+                on_release:
+                    app.root.current="paye"  
+
+
+
+
+
+
+<Childwindow>:
+    name:'child'
+     
+    Image:
+        id:ph1
+        pos_hint:{'center_x':0.5 , 'center_y':0.5}
+        size_hint_y:None
+        height:1800
+        size_hint_x:None
+        width:2000
+        source:  'bakg1.jpeg'
+    ScrollView:
+        do_scroll_x: False
+        do_scroll_y: True
+
+        BoxLayout:
+            id: main_box
+            orientation: 'vertical'
+            size_hint_y: None
+            height: self.minimum_height
+            spacing: 20
+             
+    ActionBar:
+        size:root.width,50
+        pos_hint:{'top':1}
+        background_color:0,0,0,0
+        #background_image:'img/cap.png'
+        
+        ActionView:
+            use_separator:True
+            
+            ActionPrevious:
+                 
+                with_previous: False
+                 
+                app_icon:'menuicon.jpg'
+                on_release:
+                    app.root.current="Gpage"
+            ActionButton:
+                text:'pay'
+                background_color:1,0,1,1
+                icon:'byicon.png'
+                on_release:
+                    app.root.current="paye"  
+
+
+
+<Backwindow>:
+    name:'back'
+     
+    Image:
+        id:ph1
+        pos_hint:{'center_x':0.5 , 'center_y':0.5}
+        size_hint_y:None
+        height:1800
+        size_hint_x:None
+        width:2000
+        source:  'bakg1.jpeg'
+    ScrollView:
+        do_scroll_x: False
+        do_scroll_y: True
+
+        BoxLayout:
+            id: main_box
+            orientation: 'vertical'
+            size_hint_y: None
+            height: self.minimum_height
+            spacing: 20
+             
+    ActionBar:
+        size:root.width,50
+        pos_hint:{'top':1}
+        background_color:0,0,0,0
+        #background_image:'img/cap.png'
+        
+        ActionView:
+            use_separator:True
+            
+            ActionPrevious:
+                 
+                with_previous: False
+                 
+                app_icon:'menuicon.jpg'
+                on_release:
+                    app.root.current="Gpage"
+            ActionButton:
+                text:'pay'
+                background_color:1,0,1,1
+                icon:'byicon.png'
+                on_release:
+                    app.root.current="paye"  
+
+
+
+
+<Dresswindow>:
+    name:'dress'
+     
+    Image:
+        id:ph1
+        pos_hint:{'center_x':0.5 , 'center_y':0.5}
+        size_hint_y:None
+        height:1800
+        size_hint_x:None
+        width:2000
+        source:  'bakg1.jpeg'
+    ScrollView:
+        do_scroll_x: False
+        do_scroll_y: True
+
+        BoxLayout:
+            id: main_box
+            orientation: 'vertical'
+            size_hint_y: None
+            height: self.minimum_height
+            spacing: 20
+             
+    ActionBar:
+        size:root.width,50
+        pos_hint:{'top':1}
+        background_color:0,0,0,0
+        #background_image:'img/cap.png'
+        
+        ActionView:
+            use_separator:True
+            
+            ActionPrevious:
+                 
+                with_previous: False
+                 
+                app_icon:'menuicon.jpg'
+                on_release:
+                    app.root.current="Gpage"
+            ActionButton:
+                text:'pay'
+                background_color:1,0,1,1
+                icon:'byicon.png'
+                on_release:
+                    app.root.current="paye"  
+
+
+
+
+
+<Diverswindow>:
+    name:'divers'
+     
+    Image:
+        id:ph1
+        pos_hint:{'center_x':0.5 , 'center_y':0.5}
+        size_hint_y:None
+        height:1800
+        size_hint_x:None
+        width:2000
+        source:  'bakg1.jpeg'
+    ScrollView:
+        do_scroll_x: False
+        do_scroll_y: True
+
+        BoxLayout:
+            id: main_box
+            orientation: 'vertical'
+            size_hint_y: None
+            height: self.minimum_height
+            spacing: 20
+             
+    ActionBar:
+        size:root.width,50
+        pos_hint:{'top':1}
+        background_color:0,0,0,0
+        #background_image:'img/cap.png'
+        
+        ActionView:
+            use_separator:True
+            
+            ActionPrevious:
+                 
+                with_previous: False
+                 
+                app_icon:'menuicon.jpg'
+                on_release:
+                    app.root.current="Gpage"
+            ActionButton:
+                text:'pay'
+                background_color:1,0,1,1
+                icon:'byicon.png'
+                on_release:
+                    app.root.current="paye"  
+
+
+
+ 
+
+
+
+<Womthwindow>:
+    name:'womth'
+     
+    Image:
+        id:ph1
+        pos_hint:{'center_x':0.5 , 'center_y':0.5}
+        size_hint_y:None
+        height:1800
+        size_hint_x:None
+        width:2000
+        source:  'bakg1.jpeg'
+    ScrollView:
+        do_scroll_x: False
+        do_scroll_y: True
+
+        BoxLayout:
+            id: main_box
+            orientation: 'vertical'
+            size_hint_y: None
+            height: self.minimum_height
+            spacing: 20
+             
+    ActionBar:
+        size:root.width,50
+        pos_hint:{'top':1}
+        background_color:0,0,0,0
+        #background_image:'img/cap.png'
+        
+        ActionView:
+            use_separator:True
+            
+            ActionPrevious:
+                 
+                with_previous: False
+                 
+                app_icon:'menuicon.jpg'
+                on_release:
+                    app.root.current="Gpage"
+            ActionButton:
+                text:'pay'
+                background_color:1,0,1,1
+                icon:'byicon.png'
+                on_release:
+                    app.root.current="paye"  
+
+<PayWindow>:
+    name:'paye'
+    Image:
+        id:ph1
+        pos_hint:{'center_x':0.5 , 'center_y':0.5}
+        size_hint_y:None
+        height:1800
+        size_hint_x:None
+        width:2000
+        source:  'bakg1.jpeg'
+    CheckBox: 
+
+        size_hint: None, None
+        width: root.width * 0.28
+        height: root.width * 0.28
+        pos_hint: {"center_x": 0.5, "center_y": 0.5}
+        on_active: root.col1(self, self.active)
+        background_checkbox_normal: 'imagicon.png'
+        background_checkbox_down: 'imagicon.png'
+    ActionBar:
+        size:root.width,50
+        pos_hint:{'top':1}
+        background_color:0.8,0.4,0.2,0.5
+        #background_image:'img/cap.png'
+        
+        ActionView:
+            use_separator:True
+            
+            ActionPrevious:
+                 
+                with_previous: False
+                 
+                app_icon:'menuicon.jpg'
+                on_release:
+                    app.root.current="Gpage"
+
